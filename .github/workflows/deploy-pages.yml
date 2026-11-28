@@ -1,5 +1,6 @@
 name: Deploy THE ALGORITHM KNOWS to GitHub Pages
 
+# Deploy the static site and its Git LFS videos.
 on:
   push:
     branches: ["main"]
